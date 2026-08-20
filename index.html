@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stripe Down Shop</title>
+    <script src="main.js"></script>
+    <style>
+        html, body {
+            margin: 0;
+            background-color: rgb(17, 133, 165);
+        }
+
+        canvas {
+            display: block;
+            background-color: white;
+        }
+
+        .main {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .displayshelf {
+            width: 100vw;
+            height: 100vw;
+            margin-top: 120px;
+            display: flex;
+            flex-direction: column;
+            gap: 300px;
+        }
+
+        .stripe {
+            width: 100vw;
+            height: 15vw;
+            /* background-color: rgb(104, 103, 103); */
+            display: flex;
+            gap: 150px;
+            justify-content: center;
+            transform: rotate(-0.2rad);
+        }
+
+        .stripe2 {
+            width: 100vw;
+            height: 15vw;
+            /* background-color: rgb(104, 103, 103); */
+            display: flex;
+            gap: 150px;
+            justify-content: center;
+            transform: rotate(-0.1rad);
+        }
+
+        .stripe3 {
+            width: 100vw;
+            height: 15vw;
+            /* background-color: rgb(104, 103, 103); */
+            display: flex;
+            gap: 150px;
+            justify-content: center;
+            transform: rotate(0.2rad);
+        }
+
+        .line {
+            width: 15vw;
+            height: 15vw;
+            /* background-color: black; */
+            display: flex;
+            border: 15px solid;
+        }
+
+        .menu {
+            width: 3.5vw;
+            height: 34vw;
+            margin-left: 2vw;
+            margin-top: 15vw;
+            position: fixed;
+            z-index: 1000;
+            background-color: rgb(17, 133, 165);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        p {
+            background-color: white;
+            font-family: ArialNarrow;
+        }
+
+        .footer{
+            width: 100vw;
+            height: 5vw;
+
+        }
+
+        @font-face {
+            font-family: 'ArialNarrow';
+            src: url('Arial\ Narrow.ttf') format('ttf') ;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <p> <a href="index.html">main</a></p>
+        <p><a href="about.html">about</a></p>
+        <p><a href="cart.html">cart</a></p>
+    </div>
+    <div class="main">
+        <canvas id="canvas1"></canvas>
+        <div class="displayshelf">
+            <div class="stripe">
+                <div class="line">
+                    <canvas id="canvas2"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+                <div class="line">
+                    <canvas id="canvas3"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+                <div class="line">
+                    <canvas id="canvas4"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+            </div>
+            <div class="stripe2">
+                <div class="line">
+                    <canvas id="canvas5"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+                <div class="line">
+                    <canvas id="canvas6"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+                <div class="line">
+                    <canvas id="canvas7"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+            </div>
+            <div class="stripe3">
+                <div class="line">
+                    <canvas id="canvas8"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+                <div class="line">
+                    <canvas id="canvas9"></canvas>
+                    <p>click</p>
+                    <p>-----</p>
+                    <p>to</p>
+                    <p>-----</p>
+                    <p>download</p>
+                    <p>-----</p>
+                    <p>free! no $$$ needed</p>
+                </div>
+                <div class="line">
+                    <canvas id="canvas10"></canvas>
+                    <p>click</p>
+                    <p>to</p>
+                    <p>download</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div>
+            <p>wdymsabin2026</p>
+        </div>
+        <div>
+            <p>write me at wdymsabin@yahoo.com</p>
+        </div>
+        <div>
+            <p>or just call me</p>
+        </div>
+    </footer>
+</body>
+</html>
